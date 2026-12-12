@@ -1,0 +1,4 @@
+/* Global entry stylesheet — order matters: tokens/reset → components → sections */
+@import './styles/base.css';
+@import './styles/components.css';
+@import './styles/sections.css';
